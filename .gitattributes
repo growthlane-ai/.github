@@ -1,0 +1,6 @@
+# Text checks out with LF everywhere, the same as the other Growthlane repos (gap audit G21, REL-10).
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.svg text
